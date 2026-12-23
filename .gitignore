@@ -1,3 +1,4 @@
 reversi
 reversi_debug
 *.o
+*.vscode
